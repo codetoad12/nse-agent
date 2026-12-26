@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-19T13:50:30.617954+05:30",
+  "last_updated": "2026-12-26T14:25:22.177985+05:30",
   "recommendations": {
     "RELIANCE.NS": {
-      "action": "BUY",
-      "confidence": 0.72,
+      "action": "HOLD",
+      "confidence": 0.68,
       "valuation": "fair",
       "proposed_action": "WATCH",
       "override": true,
-      "ts": "2026-12-19T13:50:30.617954+05:30"
+      "ts": "2026-12-26T14:25:22.177985+05:30"
     },
     "TCS.NS": {
       "action": "BUY",
-      "confidence": 0.82,
+      "confidence": 0.78,
       "valuation": "fair",
       "proposed_action": "BUY",
       "override": false,
-      "ts": "2026-12-19T13:50:30.617954+05:30"
+      "ts": "2026-12-26T14:25:22.177985+05:30"
     },
     "HDFCBANK.NS": {
       "action": "BUY",
@@ -23,15 +23,15 @@
       "valuation": "fair",
       "proposed_action": "WATCH",
       "override": true,
-      "ts": "2026-12-19T13:50:30.617954+05:30"
+      "ts": "2026-12-26T14:25:22.177985+05:30"
     },
     "ICICIBANK.NS": {
       "action": "BUY",
-      "confidence": 0.78,
+      "confidence": 0.72,
       "valuation": "fair",
       "proposed_action": "WATCH",
       "override": true,
-      "ts": "2026-12-19T13:50:30.617954+05:30"
+      "ts": "2026-12-26T14:25:22.177985+05:30"
     },
     "SBIN.NS": {
       "action": "BUY",
@@ -39,7 +39,7 @@
       "valuation": "cheap",
       "proposed_action": "WATCH",
       "override": true,
-      "ts": "2026-12-19T13:50:30.617954+05:30"
+      "ts": "2026-12-26T14:25:22.177985+05:30"
     },
     "MARUTI.NS": {
       "action": "WATCH",
@@ -47,7 +47,7 @@
       "valuation": "expensive",
       "proposed_action": "WATCH",
       "override": false,
-      "ts": "2026-12-19T13:50:30.617954+05:30"
+      "ts": "2026-12-26T14:25:22.177985+05:30"
     },
     "TITAN.NS": {
       "action": "WATCH",
@@ -55,7 +55,7 @@
       "valuation": "expensive",
       "proposed_action": "WATCH",
       "override": false,
-      "ts": "2026-12-19T13:50:30.617954+05:30"
+      "ts": "2026-12-26T14:25:22.177985+05:30"
     },
     "BAJFINANCE.NS": {
       "action": "BUY",
@@ -63,7 +63,7 @@
       "valuation": "fair",
       "proposed_action": "WATCH",
       "override": true,
-      "ts": "2026-12-19T13:50:30.617954+05:30"
+      "ts": "2026-12-26T14:25:22.177985+05:30"
     }
   }
 }
